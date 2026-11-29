@@ -1,0 +1,79 @@
+{
+  "title": "Movie Time",
+  "image": "images/movie-time.jpg",
+  "video": "images/movie-time.mp4",
+  "puzzleSize": [9, 16],
+  "mapSize": [2, 2],
+  "palette": 0,
+  "puzzles": [
+    {
+      "theme": "Themes",
+      "size": [3, 4],
+      "pairs": [
+        ["images/prompts/movie-time/themes/james-bond.mp3", "James Bond"],
+        ["images/prompts/movie-time/themes/lotr.mp3", "Lord of the Rings"],
+        ["images/prompts/movie-time/themes/jurassic-park.mp3", "Jurassic Park"],
+        ["images/prompts/movie-time/themes/star-wars.mp3", "Star Wars"],
+        ["images/prompts/movie-time/themes/indiana-jones.mp3", "Indiana Jones"],
+        ["images/prompts/movie-time/themes/harry-potter.mp3", "Harry Potter"],
+        ["images/prompts/movie-time/themes/inception.mp3", "Inception"],
+        ["images/prompts/movie-time/themes/jaws.mp3", "Jaws"],
+        ["images/prompts/movie-time/themes/saw.mp3", "Saw"],
+        ["images/prompts/movie-time/themes/avengers.mp3", "Avengers"],
+        ["images/prompts/movie-time/themes/halloween.mp3", "Halloween"],
+        ["images/prompts/movie-time/themes/pirates.mp3", "Pirates"]
+      ]
+    },
+    {
+      "theme": "Rising Stars",
+      "size": [3, 4],
+      "pairs": [
+        ["images/prompts/movie-time/rising/joey-king.jpg", "Joey King"],
+        ["images/prompts/movie-time/rising/dominic-sessa.jpg", "Dominic Sessa"],
+        ["images/prompts/movie-time/rising/chase-sui-wonders.jpg", "Chase Sui Wonders"],
+        ["images/prompts/movie-time/rising/charles-melton.jpg", "Charles Melton"],
+        ["images/prompts/movie-time/rising/cooper-hoffman.jpg", "Cooper Hoffman"],
+        ["images/prompts/movie-time/rising/eiza-gonzalez.jpg", "Eiza González"],
+        ["images/prompts/movie-time/rising/paapa-essiedu.jpg", "Paapa Essiedu"],
+        ["images/prompts/movie-time/rising/adria-arjona.jpg", "Adria Arjona"],
+        ["images/prompts/movie-time/rising/inde-navarrette.jpg", "Inde Navarrette"],
+        ["images/prompts/movie-time/rising/chase-infiniti.jpg", "Chase Infiniti"],
+        ["images/prompts/movie-time/rising/joseph-zada.jpg", "Joseph Zada"],
+        ["images/prompts/movie-time/rising/miles-caton.jpg", "Miles Caton"]
+      ]
+    },
+    {
+      "theme": "2026 Critical Darlings",
+      "size": [3, 3],
+      "pairs": [
+        ["images/prompts/movie-time/darlings/the-odyssey.jpg", "The Odyssey"],
+        ["images/prompts/movie-time/darlings/you-can-see-everything.jpg", "You Can See Everything"],
+        ["images/prompts/movie-time/darlings/the-debut.jpg", "The Debut"],
+        ["images/prompts/movie-time/darlings/camp-miasma.jpg", "Teenage Sex and Death at Camp Miasma"],
+        ["images/prompts/movie-time/darlings/the-invite.jpg", "The Invite"],
+        ["images/prompts/movie-time/darlings/wild-horse-nine.jpg", "Wild Horse Nine"],
+        ["images/prompts/movie-time/darlings/project-hail-mary.jpg", "Project Hail Mary"],
+        ["images/prompts/movie-time/darlings/la-bola-negra.jpg", "La Bola Negra"],
+        ["images/prompts/movie-time/darlings/artificial.jpg", "Artificial"]
+      ]
+    },
+    {
+      "theme": "Crew",
+      "size": [3, 4],
+      "pairs": [
+        ["Head of the lighting crew", "Gaffer"],
+        ["Leads the crew that rigs gear and shapes light", "Key Grip"],
+        ["Pushes the camera along its track", "Dolly Grip"],
+        ["Keeps the shot in focus as actors move", "Focus Puller"],
+        ["Snaps the slate at the start of each take", "Clapper Loader"],
+        ["Holds the microphone pole over the actors", "Boom Operator"],
+        ["Tracks continuity between takes", "Script Supervisor"],
+        ["Runs the set and keeps the schedule", "First AD"],
+        ["Entry-level helper who runs errands", "Production Assistant"],
+        ["Finds and secures places to film", "Location Manager"],
+        ["Keeps the crew fed with snacks", "Craft Services"],
+        ["Plans and supervises the action", "Stunt Coordinator"]
+      ]
+    }
+  ]
+}
