@@ -1,0 +1,87 @@
+{
+  "title": "11/29/26",
+  "image": "images/11-29-26.jpg",
+  "video": "images/11-29-26.mp4",
+  "puzzleSize": [16, 9],
+  "mapSize": [2, 2],
+  "palette": 0,
+  "puzzles": [
+    {
+      "theme": "Enemy Design",
+      "size": [4, 4],
+      "pairs": [
+        ["images/prompts/11-29-26/enemy/zelda-botw.jpg", "The Legend of Zelda: Breath of the Wild"],
+        ["images/prompts/11-29-26/enemy/elden-ring.jpg", "Elden Ring"],
+        ["images/prompts/11-29-26/enemy/undertale.jpg", "Undertale"],
+        ["images/prompts/11-29-26/enemy/god-of-war.jpg", "God of War"],
+        ["images/prompts/11-29-26/enemy/metaphor-refantazio.jpg", "Metaphor: ReFantazio"],
+        ["images/prompts/11-29-26/enemy/persona-5.jpg", "Persona 5"],
+        ["images/prompts/11-29-26/enemy/hades-ii.jpg", "Hades II"],
+        ["images/prompts/11-29-26/enemy/demons-souls.jpg", "Demon’s Souls"],
+        ["images/prompts/11-29-26/enemy/ghost-of-tsushima.jpg", "Ghost of Tsushima"],
+        ["images/prompts/11-29-26/enemy/witcher-3.jpg", "The Witcher 3"],
+        ["images/prompts/11-29-26/enemy/bayonetta.jpg", "Bayonetta"],
+        ["images/prompts/11-29-26/enemy/ratchet-clank-rift-apart.jpg", "Ratchet & Clank: Rift Apart"],
+        ["images/prompts/11-29-26/enemy/assassins-creed-ii.jpg", "Assassin’s Creed II"],
+        ["images/prompts/11-29-26/enemy/kingdom-hearts-iii.jpg", "Kingdom Hearts III"],
+        ["images/prompts/11-29-26/enemy/diablo-iv.jpg", "Diablo IV"],
+        ["images/prompts/11-29-26/enemy/gears-5.jpg", "Gears 5"]
+      ]
+    },
+    {
+      "theme": "Themes",
+      "size": [4, 4],
+      "pairs": [
+        ["images/prompts/11-29-26/themes/spider-man.mp3", "Marvel’s Spider-Man"],
+        ["images/prompts/11-29-26/themes/god-of-war.mp3", "God of War"],
+        ["images/prompts/11-29-26/themes/uncharted.mp3", "Uncharted: Drake’s Fortune"],
+        ["images/prompts/11-29-26/themes/zelda.mp3", "The Legend of Zelda"],
+        ["images/prompts/11-29-26/themes/super-mario-bros.mp3", "Super Mario Bros."],
+        ["images/prompts/11-29-26/themes/last-of-us.mp3", "The Last of Us"],
+        ["images/prompts/11-29-26/themes/portal.mp3", "Portal"],
+        ["images/prompts/11-29-26/themes/smash-brawl.mp3", "Super Smash Bros. Brawl"],
+        ["images/prompts/11-29-26/themes/mass-effect.mp3", "Mass Effect"],
+        ["images/prompts/11-29-26/themes/dragon-age.mp3", "Dragon Age: Origins"],
+        ["images/prompts/11-29-26/themes/the-sims.mp3", "The Sims"],
+        ["images/prompts/11-29-26/themes/witcher-3.mp3", "The Witcher 3"],
+        ["images/prompts/11-29-26/themes/elden-ring.mp3", "Elden Ring"],
+        ["images/prompts/11-29-26/themes/hollow-knight.mp3", "Hollow Knight"],
+        ["images/prompts/11-29-26/themes/kirby.mp3", "Kirby’s Dream Land"],
+        ["images/prompts/11-29-26/themes/doom.mp3", "Doom"]
+      ]
+    },
+    {
+      "theme": "Writers",
+      "size": [3, 3],
+      "pairs": [
+        ["Jon Paquette", "Marvel’s Spider-Man"],
+        ["Hideo Kojima", "Metal Gear Solid"],
+        ["Amy Hennig", "Uncharted"],
+        ["Drew Karpyshyn", "Mass Effect"],
+        ["Rhianna Pratchett", "Tomb Raider"],
+        ["Toby Fox", "Undertale"],
+        ["Greg Kasavin", "Hades"],
+        ["Robert Kurvitz", "Disco Elysium"],
+        ["Yoko Taro", "NieR: Automata"]
+      ]
+    },
+    {
+      "theme": "VO",
+      "size": [3, 4],
+      "pairs": [
+        ["images/prompts/11-29-26/vo/charles-martinet.jpg", "Charles Martinet"],
+        ["images/prompts/11-29-26/vo/ikue-otani.jpg", "Ikue Ōtani"],
+        ["images/prompts/11-29-26/vo/roger-craig-smith.jpg", "Roger Craig Smith"],
+        ["images/prompts/11-29-26/vo/steve-downes.jpg", "Steve Downes"],
+        ["images/prompts/11-29-26/vo/chris-judge.jpg", "Christopher Judge"],
+        ["images/prompts/11-29-26/vo/david-hayter.jpg", "David Hayter"],
+        ["images/prompts/11-29-26/vo/ashley-johnson.jpg", "Ashley Johnson"],
+        ["images/prompts/11-29-26/vo/doug-cockle.jpg", "Doug Cockle"],
+        ["images/prompts/11-29-26/vo/nolan-north.jpg", "Nolan North"],
+        ["images/prompts/11-29-26/vo/david-bateson.jpg", "David Bateson"],
+        ["images/prompts/11-29-26/vo/jennifer-hale.jpg", "Jennifer Hale"],
+        ["images/prompts/11-29-26/vo/ellen-mclain.jpg", "Ellen McLain"]
+      ]
+    }
+  ]
+}
