@@ -1,0 +1,69 @@
+{
+  "title": "12/1/26",
+  "image": "images/12-01-26.jpg",
+  "puzzleSize": [3, 4],
+  "mapSize": [2, 2],
+  "palette": 0,
+  "puzzles": [
+    {
+      "theme": "Record of the Year Nominations",
+      "size": [2, 4],
+      "pairs": [
+        ["images/prompts/12-01-26/roty/dracula.mp3", "Dracula"],
+        ["images/prompts/12-01-26/roty/fate-of-ophelia.mp3", "The Fate of Ophelia"],
+        ["images/prompts/12-01-26/roty/berghain.mp3", "Berghain"],
+        ["images/prompts/12-01-26/roty/the-cure.mp3", "the cure"],
+        ["images/prompts/12-01-26/roty/where-is-my-husband.mp3", "WHERE IS MY HUSBAND!"],
+        ["images/prompts/12-01-26/roty/i-just-might.mp3", "I Just Might"],
+        ["images/prompts/12-01-26/roty/choosin-texas.mp3", "Choosin’ Texas"],
+        ["images/prompts/12-01-26/roty/man-i-need.mp3", "Man I Need"]
+      ]
+    },
+    {
+      "theme": "Album of the Year Nominations",
+      "size": [2, 4],
+      "pairs": [
+        ["images/prompts/12-01-26/aoty/lost-weekend.jpg", "Lost Weekend"],
+        ["images/prompts/12-01-26/aoty/the-art-of-loving.jpg", "The Art of Loving"],
+        ["images/prompts/12-01-26/aoty/dandelion.jpg", "Dandelion"],
+        ["images/prompts/12-01-26/aoty/the-romantic.jpg", "The Romantic"],
+        ["images/prompts/12-01-26/aoty/this-music-may-contain-hope.jpg", "THIS MUSIC MAY CONTAIN HOPE."],
+        ["images/prompts/12-01-26/aoty/sad-girl-in-love.jpg", "you seem pretty sad for a girl so in love"],
+        ["images/prompts/12-01-26/aoty/lux.jpg", "LUX (Complete Works)"],
+        ["images/prompts/12-01-26/aoty/the-life-of-a-showgirl.jpg", "The Life of a Showgirl"]
+      ]
+    },
+    {
+      "theme": "Best New Artist",
+      "size": [2, 4],
+      "pairs": [
+        ["images/prompts/12-01-26/bna/angine-de-poitrine.jpg", "Angine de Poitrine"],
+        ["images/prompts/12-01-26/bna/geese.jpg", "Geese"],
+        ["images/prompts/12-01-26/bna/ella-langley.jpg", "Ella Langley"],
+        ["images/prompts/12-01-26/bna/slayyyter.jpg", "Slayyyter"],
+        ["images/prompts/12-01-26/bna/sienna-spiro.jpg", "Sienna Spiro"],
+        ["images/prompts/12-01-26/bna/don-toliver.jpg", "Don Toliver"],
+        ["images/prompts/12-01-26/bna/remi-wolf.jpg", "Remi Wolf"],
+        ["images/prompts/12-01-26/bna/the-womack-sisters.jpg", "The Womack Sisters"]
+      ]
+    },
+    {
+      "theme": "Music Credits",
+      "size": [3, 4],
+      "pairs": [
+        ["Oversees the sound and direction of a recording", "Producer"],
+        ["Funds or supervises the whole project", "Executive Producer"],
+        ["Captures the performances in the studio", "Recording Engineer"],
+        ["Balances all the tracks into one final mix", "Mixing Engineer"],
+        ["Gives the final mix its polish and loudness", "Mastering Engineer"],
+        ["Writes the words", "Lyricist"],
+        ["Writes the melody and music", "Composer"],
+        ["Decides which instruments play which parts", "Arranger"],
+        ["Hired player who performs on the recording", "Session Musician"],
+        ["Guest performer billed alongside the main artist", "Featured Artist"],
+        ["Label rep who signs artists and guides the project", "A&R"],
+        ["Builds the beats and electronic parts", "Programmer"]
+      ]
+    }
+  ]
+}
