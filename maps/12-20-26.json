@@ -1,0 +1,279 @@
+{
+  "title": "12/20 for Lauren and Nicholas",
+  "image": "images/12-20-26.jpg",
+  "puzzleSize": [
+    3,
+    4
+  ],
+  "mapSize": [
+    2,
+    2
+  ],
+  "palette": 0,
+  "puzzles": [
+    {
+      "theme": "Getting Blitzed",
+      "size": [
+        4,
+        4
+      ],
+      "pairs": [
+        [
+          "Aged a second time in a new, freshly charred barrel",
+          "Double Oaked"
+        ],
+        [
+          "Whisky from one distillery, made only from malted barley",
+          "Single Malt"
+        ],
+        [
+          "Bottled straight from the barrel, no water added",
+          "Cask Strength"
+        ],
+        [
+          "Served at room temperature, no ice or mixer",
+          "Neat"
+        ],
+        [
+          "Poured over ice",
+          "On the Rocks"
+        ],
+        [
+          "Chilled with ice, strained into a stemmed glass",
+          "Up"
+        ],
+        [
+          "Twice the alcohol-by-volume percentage",
+          "Proof"
+        ],
+        [
+          "One distillery, one season, aged 4+ years, bottled at 100 proof",
+          "Bottled-in-Bond"
+        ],
+        [
+          "Malt dried over burning peat for a smoky flavor",
+          "Peated"
+        ],
+        [
+          "Blended from a limited number of selected barrels",
+          "Small Batch"
+        ],
+        [
+          "Every bottle comes from one individual barrel",
+          "Single Barrel"
+        ],
+        [
+          "Spirit lost to evaporation while aging",
+          "Angel's Share"
+        ],
+        [
+          "The grain recipe a whiskey is made from",
+          "Mash Bill"
+        ],
+        [
+          "A drink taken right after a shot",
+          "Chaser"
+        ],
+        [
+          "A martini with olive brine added",
+          "Dirty"
+        ],
+        [
+          "A small pour of whisky, Scottish style",
+          "Dram"
+        ]
+      ]
+    },
+    {
+      "theme": "Flags",
+      "size": [
+        4,
+        5
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-20-26/flags/jp.png",
+          "Japan"
+        ],
+        [
+          "images/prompts/12-20-26/flags/kr.png",
+          "South Korea"
+        ],
+        [
+          "images/prompts/12-20-26/flags/ie.png",
+          "Ireland"
+        ],
+        [
+          "images/prompts/12-20-26/flags/ca.png",
+          "Canada"
+        ],
+        [
+          "images/prompts/12-20-26/flags/br.png",
+          "Brazil"
+        ],
+        [
+          "images/prompts/12-20-26/flags/gb.png",
+          "United Kingdom"
+        ],
+        [
+          "images/prompts/12-20-26/flags/gr.png",
+          "Greece"
+        ],
+        [
+          "images/prompts/12-20-26/flags/se.png",
+          "Sweden"
+        ],
+        [
+          "images/prompts/12-20-26/flags/ar.png",
+          "Argentina"
+        ],
+        [
+          "images/prompts/12-20-26/flags/in.png",
+          "India"
+        ],
+        [
+          "images/prompts/12-20-26/flags/za.png",
+          "South Africa"
+        ],
+        [
+          "images/prompts/12-20-26/flags/jm.png",
+          "Jamaica"
+        ],
+        [
+          "images/prompts/12-20-26/flags/bt.png",
+          "Bhutan"
+        ],
+        [
+          "images/prompts/12-20-26/flags/kz.png",
+          "Kazakhstan"
+        ],
+        [
+          "images/prompts/12-20-26/flags/lk.png",
+          "Sri Lanka"
+        ],
+        [
+          "images/prompts/12-20-26/flags/np.png",
+          "Nepal"
+        ],
+        [
+          "images/prompts/12-20-26/flags/mz.png",
+          "Mozambique"
+        ],
+        [
+          "images/prompts/12-20-26/flags/ki.png",
+          "Kiribati"
+        ],
+        [
+          "images/prompts/12-20-26/flags/bn.png",
+          "Brunei"
+        ],
+        [
+          "images/prompts/12-20-26/flags/sc.png",
+          "Seychelles"
+        ]
+      ]
+    },
+    {
+      "theme": "Twinks",
+      "size": [
+        3,
+        3
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-20-26/twinks/joe-locke.jpg",
+          "Joe Locke"
+        ],
+        [
+          "images/prompts/12-20-26/twinks/troye-sivan.jpg",
+          "Troye Sivan"
+        ],
+        [
+          "images/prompts/12-20-26/twinks/noah-schnapp.jpg",
+          "Noah Schnapp"
+        ],
+        [
+          "images/prompts/12-20-26/twinks/timothee-chalamet.jpg",
+          "Timothée Chalamet"
+        ],
+        [
+          "images/prompts/12-20-26/twinks/mike-faist.jpg",
+          "Mike Faist"
+        ],
+        [
+          "images/prompts/12-20-26/twinks/ian-alexander.jpg",
+          "Ian Alexander"
+        ],
+        [
+          "images/prompts/12-20-26/twinks/ruaridh-mollica.jpg",
+          "Ruaridh Mollica"
+        ],
+        [
+          "images/prompts/12-20-26/twinks/sebastian-croft.jpg",
+          "Sebastian Croft"
+        ],
+        [
+          "images/prompts/12-20-26/twinks/william-gao.jpg",
+          "William Gao"
+        ]
+      ]
+    },
+    {
+      "theme": "Libbed Up",
+      "size": [
+        3,
+        4
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-20-26/libbed/ilhan-omar.jpg",
+          "Ilhan Omar"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/zohran-mamdani.jpg",
+          "Zohran Mamdani"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/david-hogg.jpg",
+          "David Hogg"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/maxwell-frost.jpg",
+          "Maxwell Frost"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/kat-abughazaleh.jpg",
+          "Kat Abughazaleh"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/saikat-chakrabarti.jpg",
+          "Saikat Chakrabarti"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/chi-osse.jpg",
+          "Chi Ossé"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/summer-lee.jpg",
+          "Summer Lee"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/varshini-prakash.jpg",
+          "Varshini Prakash"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/omar-fateh.jpg",
+          "Omar Fateh"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/angie-nixon.jpg",
+          "Angie Nixon"
+        ],
+        [
+          "images/prompts/12-20-26/libbed/james-talarico.jpg",
+          "James Talarico"
+        ]
+      ]
+    }
+  ]
+}
