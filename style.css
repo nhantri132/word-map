@@ -289,18 +289,35 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* ---------- landscape (laptops, sideways phones/tablets): board on the left, answers on the right ---------- */
 @media (orientation: landscape) and (min-width: 700px) {
-  #app:has(main.play) { max-width: 1280px; }
+  #app:has(main.play) { max-width: 1400px; }
   main.play {
-    display: grid; grid-template-columns: auto minmax(240px, 1fr);
-    grid-template-rows: auto auto 1fr; column-gap: 28px; align-items: start;
+    --top: 96px;
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr; column-gap: 24px; align-items: start;
   }
   main.play .bar { grid-column: 1 / -1; }
-  main.play .boardwrap { grid-column: 1; grid-row: 2 / 4; }
-  main.play .board { width: min(calc((100dvh - 96px) * var(--cols) / var(--rows)), 62vw, 820px); }
+  main.play .boardwrap { grid-column: 1; grid-row: 2 / 4; container-type: inline-size; }
+  /* picture/clip boards stay square-celled, as big as the column and screen height allow */
+  main.play .board { width: min(100cqw, calc((100dvh - var(--top)) * var(--cols) / var(--rows))); }
+  /* text boards fill the whole left half; cells stretch wider than square when the screen is short */
+  main.play .board.txtonly {
+    width: 100cqw; height: min(calc(100dvh - var(--top)), calc(100cqw * var(--rows) / var(--cols)));
+    grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+  }
+  main.play .board.txtonly .sq { aspect-ratio: auto; }
   main.play .tools { grid-column: 2; grid-row: 2; margin: 0 auto; max-width: 520px; }
   main.play .tray, main.play .donebar {
     grid-column: 2; grid-row: 3; align-self: stretch;
-    max-height: calc(100dvh - 140px); padding-top: 14px;
+    max-height: calc(100dvh - var(--top) - 44px); padding-top: 12px;
   }
   main.play .tray { align-content: flex-start; }
+}
+/* short landscape screens (phones turned sideways): slimmer header and answer tiles */
+@media (orientation: landscape) and (min-width: 700px) and (max-height: 520px) {
+  main.play { --top: 76px; padding-bottom: 8px; }
+  main.play .bar { padding: 6px 0 6px; gap: 10px; }
+  main.play .bar h2 { font-size: 18px; }
+  main.play .bar .back { width: 34px; height: 34px; }
+  main.play .tile { padding: 9px 12px; font-size: 15px; }
+  main.play .tray { gap: 7px; }
 }

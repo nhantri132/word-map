@@ -329,7 +329,7 @@ function seededShuffle(arr, seedStr) {
 function fitText(sq, max, min = 9) {
   const box = sq.querySelector('.txt'), inner = box && box.firstElementChild;
   if (!inner) return;
-  if (!max) max = Math.round(Math.min(24, Math.max(16, sq.clientWidth / 5.5)));  // bigger squares, bigger text
+  if (!max) max = Math.round(Math.min(24, Math.max(16, Math.min(sq.clientWidth, sq.clientHeight || sq.clientWidth) / 5.5)));  // bigger squares, bigger text
   let s = max;
   sq.classList.remove('clipped');
   inner.style.fontSize = s + 'px';
@@ -608,7 +608,7 @@ async function puzzleView(id, pi) {
   app.innerHTML = `<main class="play">
     <header class="bar"><a class="back" href="#/m/${encodeURIComponent(id)}" aria-label="Back to map">‹</a>
       <div class="ttl"><h2>${esc(pz.theme)}</h2><small id="count"></small></div></header>
-    <div class="boardwrap"><div class="board" style="--cols:${pz.c};--rows:${pz.r}">
+    <div class="boardwrap"><div class="board${pz.pairs.some(hasMedia) ? '' : ' txtonly'}" style="--cols:${pz.c};--rows:${pz.r}">
       ${[...Array(N).keys()].map(pos => `<button class="sq${hasMedia(pairAt(pos)) ? ' hasimg' : ''}" data-i="${pos}">${promptHTML(pairAt(pos))}</button>`).join('')}
     </div></div>
     <div class="tools" id="tools">
