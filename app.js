@@ -378,7 +378,8 @@ function drawThumb(canvas, map, pixels, p) {
 }
 
 /* ---------------------------------------------------------------- router */
-async function route() {
+async function route() { await routeView(); addFullscreenButton(); }
+async function routeView() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   try {
     if (parts[0] === 'm' && parts[1] && parts[2] === 'p') return await puzzleView(parts[1], parseInt(parts[3], 10));
@@ -393,6 +394,35 @@ async function route() {
   }
 }
 window.addEventListener('hashchange', route);
+
+// Full screen toggle (hides the browser's address bar). Not offered where the browser can't do it (iPhone Safari).
+const FS_ICON = {
+  on: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
+  off: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>',
+};
+const repaintFs = () => document.querySelectorAll('.fsbtn').forEach(b => b.paint && b.paint());
+document.addEventListener('fullscreenchange', repaintFs);
+document.addEventListener('webkitfullscreenchange', repaintFs);
+function addFullscreenButton() {
+  const root = document.documentElement;
+  if (!(document.fullscreenEnabled || document.webkitFullscreenEnabled)) return;
+  const head = app.querySelector('header.bar, header.top');
+  if (!head || head.querySelector('.fsbtn')) return;
+  const b = document.createElement('button');
+  b.className = 'fsbtn';
+  const isFs = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
+  const paint = () => { const on = isFs(); b.innerHTML = on ? FS_ICON.off : FS_ICON.on; b.setAttribute('aria-label', on ? 'Exit full screen' : 'Full screen'); };
+  b.addEventListener('click', async () => {
+    try {
+      if (isFs()) await (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      else await (root.requestFullscreen ? root.requestFullscreen({ navigationUI: 'hide' }) : root.webkitRequestFullscreen());
+    } catch (e) { console.warn(e); }
+  });
+  b.paint = paint;
+  paint();
+  const hap = head.querySelector('#hap, #reset');
+  hap ? head.insertBefore(b, hap) : head.appendChild(b);
+}
 
 /* ---------------------------------------------------------------- video upkeep
    iPhone/iPad Safari is fussy about looping videos added after the page loads: it wants the
