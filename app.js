@@ -605,7 +605,7 @@ async function puzzleView(id, pi) {
   const hasSound = pz.pairs.some(q => q.audio);
   Clip.preload(pz.pairs.filter(q => q.audio).map(q => q.audio));
 
-  app.innerHTML = `<main>
+  app.innerHTML = `<main class="play">
     <header class="bar"><a class="back" href="#/m/${encodeURIComponent(id)}" aria-label="Back to map">‹</a>
       <div class="ttl"><h2>${esc(pz.theme)}</h2><small id="count"></small></div></header>
     <div class="boardwrap"><div class="board" style="--cols:${pz.c};--rows:${pz.r}">

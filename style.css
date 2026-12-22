@@ -286,3 +286,21 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font: 700 clamp(12px, 3.2vw, 18px)/1 var(--font, system-ui), sans-serif; color: var(--tile); opacity: .9;
 }
 .sq.playing .anum { color: var(--accent); }
+
+/* ---------- landscape (laptops, sideways phones/tablets): board on the left, answers on the right ---------- */
+@media (orientation: landscape) and (min-width: 700px) {
+  #app:has(main.play) { max-width: 1280px; }
+  main.play {
+    display: grid; grid-template-columns: auto minmax(240px, 1fr);
+    grid-template-rows: auto auto 1fr; column-gap: 28px; align-items: start;
+  }
+  main.play .bar { grid-column: 1 / -1; }
+  main.play .boardwrap { grid-column: 1; grid-row: 2 / 4; }
+  main.play .board { width: min(calc((100dvh - 96px) * var(--cols) / var(--rows)), 62vw, 820px); }
+  main.play .tools { grid-column: 2; grid-row: 2; margin: 0 auto; max-width: 520px; }
+  main.play .tray, main.play .donebar {
+    grid-column: 2; grid-row: 3; align-self: stretch;
+    max-height: calc(100dvh - 140px); padding-top: 14px;
+  }
+  main.play .tray { align-content: flex-start; }
+}
