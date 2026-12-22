@@ -1,0 +1,245 @@
+{
+  "title": "12/22 Mee Family",
+  "image": "images/12-22-26.jpg",
+  "video": "images/12-22-26.mp4",
+  "puzzleSize": [
+    9,
+    16
+  ],
+  "mapSize": [
+    2,
+    2
+  ],
+  "palette": 0,
+  "puzzles": [
+    {
+      "theme": "I Am The Law",
+      "size": [
+        3,
+        4
+      ],
+      "pairs": [
+        [
+          "Proof you were somewhere else at the time",
+          "Alibi"
+        ],
+        [
+          "Lying under oath",
+          "Perjury"
+        ],
+        [
+          "A court order to testify or hand over evidence",
+          "Subpoena"
+        ],
+        [
+          "A formal finding of not guilty",
+          "Acquittal"
+        ],
+        [
+          "A written statement sworn under oath",
+          "Affidavit"
+        ],
+        [
+          "A civil wrong that causes someone harm or loss",
+          "Tort"
+        ],
+        [
+          "Questioning potential jurors before a trial",
+          "Voir Dire"
+        ],
+        [
+          "The right to challenge unlawful detention before a judge",
+          "Habeas Corpus"
+        ],
+        [
+          "The “guilty mind”: criminal intent",
+          "Mens Rea"
+        ],
+        [
+          "A case already decided can't be brought again",
+          "Res Judicata"
+        ],
+        [
+          "A higher court agreeing to review a lower court's case",
+          "Certiorari"
+        ],
+        [
+          "Barred from contradicting your own earlier words or actions",
+          "Estoppel"
+        ]
+      ]
+    },
+    {
+      "theme": "Scrooged",
+      "size": [
+        3,
+        3
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-22-26/scrooge/alastair-sim.jpg",
+          "Alastair Sim"
+        ],
+        [
+          "images/prompts/12-22-26/scrooge/george-c-scott.jpg",
+          "George C. Scott"
+        ],
+        [
+          "images/prompts/12-22-26/scrooge/michael-caine.jpg",
+          "Michael Caine"
+        ],
+        [
+          "images/prompts/12-22-26/scrooge/alan-young.jpg",
+          "Alan Young"
+        ],
+        [
+          "images/prompts/12-22-26/scrooge/patrick-stewart.jpg",
+          "Patrick Stewart"
+        ],
+        [
+          "images/prompts/12-22-26/scrooge/jim-carrey.jpg",
+          "Jim Carrey"
+        ],
+        [
+          "images/prompts/12-22-26/scrooge/bill-murray.jpg",
+          "Bill Murray"
+        ],
+        [
+          "images/prompts/12-22-26/scrooge/johnny-depp.jpg",
+          "Johnny Depp"
+        ],
+        [
+          "images/prompts/12-22-26/scrooge/guy-pearce.jpg",
+          "Guy Pearce"
+        ]
+      ]
+    },
+    {
+      "theme": "Florida",
+      "size": [
+        3,
+        3
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-22-26/florida/pensacola.jpg",
+          "Pensacola",
+          "images/prompts/12-22-26/florida/pensacola-full.jpg"
+        ],
+        [
+          "images/prompts/12-22-26/florida/tallahassee.jpg",
+          "Tallahassee",
+          "images/prompts/12-22-26/florida/tallahassee-full.jpg"
+        ],
+        [
+          "images/prompts/12-22-26/florida/jacksonville.jpg",
+          "Jacksonville",
+          "images/prompts/12-22-26/florida/jacksonville-full.jpg"
+        ],
+        [
+          "images/prompts/12-22-26/florida/gainesville.jpg",
+          "Gainesville",
+          "images/prompts/12-22-26/florida/gainesville-full.jpg"
+        ],
+        [
+          "images/prompts/12-22-26/florida/orlando.jpg",
+          "Orlando",
+          "images/prompts/12-22-26/florida/orlando-full.jpg"
+        ],
+        [
+          "images/prompts/12-22-26/florida/tampa.jpg",
+          "Tampa",
+          "images/prompts/12-22-26/florida/tampa-full.jpg"
+        ],
+        [
+          "images/prompts/12-22-26/florida/fort-myers.jpg",
+          "Fort Myers",
+          "images/prompts/12-22-26/florida/fort-myers-full.jpg"
+        ],
+        [
+          "images/prompts/12-22-26/florida/miami.jpg",
+          "Miami",
+          "images/prompts/12-22-26/florida/miami-full.jpg"
+        ],
+        [
+          "images/prompts/12-22-26/florida/key-west.jpg",
+          "Key West",
+          "images/prompts/12-22-26/florida/key-west-full.jpg"
+        ]
+      ]
+    },
+    {
+      "theme": "TV",
+      "size": [
+        4,
+        4
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-22-26/tv/loki.mp3",
+          "Loki"
+        ],
+        [
+          "images/prompts/12-22-26/tv/dexter.mp3",
+          "Dexter"
+        ],
+        [
+          "images/prompts/12-22-26/tv/game-of-thrones.mp3",
+          "Game of Thrones"
+        ],
+        [
+          "images/prompts/12-22-26/tv/greys-anatomy.mp3",
+          "Grey’s Anatomy"
+        ],
+        [
+          "images/prompts/12-22-26/tv/gilmore-girls.mp3",
+          "Gilmore Girls"
+        ],
+        [
+          "images/prompts/12-22-26/tv/golden-girls.mp3",
+          "The Golden Girls"
+        ],
+        [
+          "images/prompts/12-22-26/tv/big-bang-theory.mp3",
+          "The Big Bang Theory"
+        ],
+        [
+          "images/prompts/12-22-26/tv/mash.mp3",
+          "M*A*S*H"
+        ],
+        [
+          "images/prompts/12-22-26/tv/gilligans-island.mp3",
+          "Gilligan’s Island"
+        ],
+        [
+          "images/prompts/12-22-26/tv/brady-bunch.mp3",
+          "The Brady Bunch"
+        ],
+        [
+          "images/prompts/12-22-26/tv/x-files.mp3",
+          "The X-Files"
+        ],
+        [
+          "images/prompts/12-22-26/tv/twilight-zone.mp3",
+          "The Twilight Zone"
+        ],
+        [
+          "images/prompts/12-22-26/tv/succession.mp3",
+          "Succession"
+        ],
+        [
+          "images/prompts/12-22-26/tv/malcolm.mp3",
+          "Malcolm in the Middle"
+        ],
+        [
+          "images/prompts/12-22-26/tv/mary-tyler-moore.mp3",
+          "The Mary Tyler Moore Show"
+        ],
+        [
+          "images/prompts/12-22-26/tv/star-trek.mp3",
+          "Star Trek"
+        ]
+      ]
+    }
+  ]
+}
