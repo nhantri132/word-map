@@ -330,11 +330,16 @@ function fitText(sq, max, min = 9) {
   const box = sq.querySelector('.txt'), inner = box && box.firstElementChild;
   if (!inner) return;
   if (!max) max = Math.round(Math.min(24, Math.max(16, Math.min(sq.clientWidth, sq.clientHeight || sq.clientWidth) / 5.5)));  // bigger squares, bigger text
-  let s = max;
   sq.classList.remove('clipped');
-  inner.style.fontSize = s + 'px';
   const over = () => inner.offsetHeight > box.clientHeight + 1 || inner.scrollWidth > box.clientWidth + 1;
-  while (s > min && over()) { s -= 0.5; inner.style.fontSize = s + 'px'; }
+  const set = v => { inner.style.fontSize = v + 'px'; };
+  // Binary search in half-pixel steps: a handful of layouts per square instead of dozens.
+  set(max);
+  if (over()) {
+    let lo = min * 2, hi = max * 2 - 1;          // in half-pixels; max itself is known to overflow
+    while (lo < hi) { const mid = (lo + hi + 1) >> 1; set(mid / 2); if (over()) hi = mid - 1; else lo = mid; }
+    set(lo / 2);
+  }
   sq.classList.toggle('clipped', over());
 }
 
@@ -529,7 +534,7 @@ async function mapView(id, { peek = false } = {}) {
     <div class="mapwrap"><div class="map" style="--mc:${map.mc};--mr:${map.mr};--pc:${map.pc};--pr:${map.pr}">
       ${map.puzzles.map(sector).join('')}
       ${!map.revealOriginal ? '' : map.video
-        ? `<video class="orig" src="${esc(map.video)}" poster="${esc(map.image)}" muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture></video>`
+        ? `<video class="orig" src="${esc(map.video)}" poster="${esc(map.image)}" muted loop playsinline webkit-playsinline preload="${complete ? 'auto' : 'none'}" disablepictureinpicture></video>`
         : `<img class="orig" src="${esc(map.image)}" alt="">`}
     </div></div>
     <div class="mapfoot" id="foot">${complete ? '' : 'Tap a section to solve it. Finish them all to reveal the picture.'}</div>
