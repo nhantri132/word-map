@@ -1,0 +1,280 @@
+{
+  "title": "12/23 Mee Family",
+  "image": "images/12-23-26.jpg",
+  "video": "images/12-23-26.mp4",
+  "puzzleSize": [
+    9,
+    16
+  ],
+  "mapSize": [
+    2,
+    2
+  ],
+  "palette": 0,
+  "puzzles": [
+    {
+      "theme": "Gaelic",
+      "size": [
+        3,
+        3
+      ],
+      "pairs": [
+        [
+          "Dia duit",
+          "Hello"
+        ],
+        [
+          "Slán",
+          "Goodbye"
+        ],
+        [
+          "Go raibh maith agat",
+          "Thank you"
+        ],
+        [
+          "Fáilte",
+          "Welcome"
+        ],
+        [
+          "Sláinte",
+          "Cheers"
+        ],
+        [
+          "Craic",
+          "Fun"
+        ],
+        [
+          "Grá",
+          "Love"
+        ],
+        [
+          "Uisce",
+          "Water"
+        ],
+        [
+          "Madra",
+          "Dog"
+        ]
+      ]
+    },
+    {
+      "theme": "A Good Catholic",
+      "size": [
+        4,
+        4
+      ],
+      "pairs": [
+        [
+          "The birth of Jesus",
+          "Christmas"
+        ],
+        [
+          "Jesus rises from the dead",
+          "Easter Sunday"
+        ],
+        [
+          "Ashes on the forehead begin Lent",
+          "Ash Wednesday"
+        ],
+        [
+          "Jesus enters Jerusalem to waving branches",
+          "Palm Sunday"
+        ],
+        [
+          "The Last Supper",
+          "Holy Thursday"
+        ],
+        [
+          "The crucifixion",
+          "Good Friday"
+        ],
+        [
+          "The Holy Spirit descends on the apostles",
+          "Pentecost"
+        ],
+        [
+          "Jesus rises bodily into heaven",
+          "Ascension"
+        ],
+        [
+          "The Magi visit the infant Jesus",
+          "Epiphany"
+        ],
+        [
+          "Mary honored on New Year's Day",
+          "Mary, Mother of God"
+        ],
+        [
+          "Jesus presented at the Temple; candles blessed",
+          "Candlemas"
+        ],
+        [
+          "Gabriel tells Mary she'll bear a son",
+          "Annunciation"
+        ],
+        [
+          "Mary taken body and soul into heaven",
+          "Assumption"
+        ],
+        [
+          "Honoring every saint in heaven",
+          "All Saints' Day"
+        ],
+        [
+          "Praying for the faithful departed",
+          "All Souls' Day"
+        ],
+        [
+          "Mary conceived without original sin",
+          "Immaculate Conception"
+        ]
+      ]
+    },
+    {
+      "theme": "Dog Breed",
+      "size": [
+        4,
+        4
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-23-26/dogs/afghan-hound.jpg",
+          "Afghan Hound"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/american-bulldog.jpg",
+          "American Bulldog"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/australian-shepherd.jpg",
+          "Australian Shepherd"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/bearded-collie.jpg",
+          "Bearded Collie"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/cairn-terrier.jpg",
+          "Cairn Terrier"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/dachshund.jpg",
+          "Dachshund"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/english-cocker-spaniel.jpg",
+          "English Cocker Spaniel"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/french-bulldog.jpg",
+          "French Bulldog"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/giant-schnauzer.jpg",
+          "Giant Schnauzer"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/hokkaido.jpg",
+          "Hokkaido"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/japanese-spitz.jpg",
+          "Japanese Spitz"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/komondor.jpg",
+          "Komondor"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/pekingese.jpg",
+          "Pekingese"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/pembroke-welsh-corgi.jpg",
+          "Pembroke Welsh Corgi"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/russian-toy.jpg",
+          "Russian Toy"
+        ],
+        [
+          "images/prompts/12-23-26/dogs/yorkshire-terrier.jpg",
+          "Yorkshire Terrier"
+        ]
+      ]
+    },
+    {
+      "theme": "Country",
+      "size": [
+        4,
+        4
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-23-26/country/garth-brooks.mp3",
+          "Garth Brooks"
+        ],
+        [
+          "images/prompts/12-23-26/country/kacey-musgraves.mp3",
+          "Kacey Musgraves"
+        ],
+        [
+          "images/prompts/12-23-26/country/hank-williams-jr.mp3",
+          "Hank Williams Jr."
+        ],
+        [
+          "images/prompts/12-23-26/country/hank-williams.mp3",
+          "Hank Williams"
+        ],
+        [
+          "images/prompts/12-23-26/country/carrie-underwood.mp3",
+          "Carrie Underwood"
+        ],
+        [
+          "images/prompts/12-23-26/country/johnny-cash.mp3",
+          "Johnny Cash"
+        ],
+        [
+          "images/prompts/12-23-26/country/chris-stapleton.mp3",
+          "Chris Stapleton"
+        ],
+        [
+          "images/prompts/12-23-26/country/waylon-jennings.mp3",
+          "Waylon Jennings"
+        ],
+        [
+          "images/prompts/12-23-26/country/willie-nelson.mp3",
+          "Willie Nelson"
+        ],
+        [
+          "images/prompts/12-23-26/country/toby-keith.mp3",
+          "Toby Keith"
+        ],
+        [
+          "images/prompts/12-23-26/country/skeeter-davis.mp3",
+          "Skeeter Davis"
+        ],
+        [
+          "images/prompts/12-23-26/country/merle-haggard.mp3",
+          "Merle Haggard"
+        ],
+        [
+          "images/prompts/12-23-26/country/dolly-parton.mp3",
+          "Dolly Parton"
+        ],
+        [
+          "images/prompts/12-23-26/country/david-allan-coe.mp3",
+          "David Allan Coe"
+        ],
+        [
+          "images/prompts/12-23-26/country/darius-rucker.mp3",
+          "Darius Rucker"
+        ],
+        [
+          "images/prompts/12-23-26/country/zach-bryan.mp3",
+          "Zach Bryan"
+        ]
+      ]
+    }
+  ]
+}
