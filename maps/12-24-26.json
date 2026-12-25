@@ -1,0 +1,291 @@
+{
+  "title": "12/24 Mee Family",
+  "image": "images/12-24-26.jpg",
+  "puzzleSize": [
+    3,
+    4
+  ],
+  "mapSize": [
+    2,
+    2
+  ],
+  "palette": 0,
+  "puzzles": [
+    {
+      "theme": "Mee House",
+      "size": [
+        4,
+        4
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-24-26/house/twin-bedroom.jpg",
+          "Twin Bedroom",
+          "images/prompts/12-24-26/house/twin-bedroom-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/washer-dryer-closet.jpg",
+          "Washer Dryer Closet",
+          "images/prompts/12-24-26/house/washer-dryer-closet-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/jessicas-room.jpg",
+          "Jessica's Room",
+          "images/prompts/12-24-26/house/jessicas-room-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/downstairs-bathroom.jpg",
+          "Downstairs Bathroom",
+          "images/prompts/12-24-26/house/downstairs-bathroom-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/living-room.jpg",
+          "Living Room",
+          "images/prompts/12-24-26/house/living-room-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/kitchen.jpg",
+          "Kitchen",
+          "images/prompts/12-24-26/house/kitchen-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/dining-room.jpg",
+          "Dining Room",
+          "images/prompts/12-24-26/house/dining-room-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/loft.jpg",
+          "Loft",
+          "images/prompts/12-24-26/house/loft-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/master-bathroom.jpg",
+          "Master Bathroom",
+          "images/prompts/12-24-26/house/master-bathroom-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/master-bedroom.jpg",
+          "Master Bedroom",
+          "images/prompts/12-24-26/house/master-bedroom-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/barracks.jpg",
+          "Barracks",
+          "images/prompts/12-24-26/house/barracks-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/back-porch.jpg",
+          "Back Porch",
+          "images/prompts/12-24-26/house/back-porch-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/glass-house.jpg",
+          "Glass House",
+          "images/prompts/12-24-26/house/glass-house-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/outhouse.jpg",
+          "Outhouse",
+          "images/prompts/12-24-26/house/outhouse-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/front-porch.jpg",
+          "Front Porch",
+          "images/prompts/12-24-26/house/front-porch-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/house/apartment.jpg",
+          "Apartment",
+          "images/prompts/12-24-26/house/apartment-full.jpg"
+        ]
+      ]
+    },
+    {
+      "theme": "Santa",
+      "size": [
+        3,
+        3
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-24-26/santa/tim-allen.jpg",
+          "Tim Allen"
+        ],
+        [
+          "images/prompts/12-24-26/santa/billy-bob-thornton.jpg",
+          "Billy Bob Thornton"
+        ],
+        [
+          "images/prompts/12-24-26/santa/richard-attenborough.jpg",
+          "Richard Attenborough"
+        ],
+        [
+          "images/prompts/12-24-26/santa/kurt-russell.jpg",
+          "Kurt Russell"
+        ],
+        [
+          "images/prompts/12-24-26/santa/jk-simmons.jpg",
+          "J.K. Simmons"
+        ],
+        [
+          "images/prompts/12-24-26/santa/ed-asner.jpg",
+          "Ed Asner"
+        ],
+        [
+          "images/prompts/12-24-26/santa/paul-giamatti.jpg",
+          "Paul Giamatti"
+        ],
+        [
+          "images/prompts/12-24-26/santa/john-goodman.jpg",
+          "John Goodman"
+        ],
+        [
+          "images/prompts/12-24-26/santa/arnold-schwarzenegger.jpg",
+          "Arnold Schwarzenegger"
+        ]
+      ]
+    },
+    {
+      "theme": "Memory Lane",
+      "size": [
+        4,
+        3
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-24-26/memory/m01-2009.jpg",
+          "2009",
+          "images/prompts/12-24-26/memory/m01-2009-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m02-2010.jpg",
+          "2010",
+          "images/prompts/12-24-26/memory/m02-2010-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m03-2011.jpg",
+          "2011",
+          "images/prompts/12-24-26/memory/m03-2011-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m04-2012.jpg",
+          "2012",
+          "images/prompts/12-24-26/memory/m04-2012-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m05-2013.jpg",
+          "2013",
+          "images/prompts/12-24-26/memory/m05-2013-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m06-2014.jpg",
+          "2014",
+          "images/prompts/12-24-26/memory/m06-2014-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m07-2016.jpg",
+          "2016",
+          "images/prompts/12-24-26/memory/m07-2016-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m08-2017.jpg",
+          "2017",
+          "images/prompts/12-24-26/memory/m08-2017-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m09-2019.jpg",
+          "2019",
+          "images/prompts/12-24-26/memory/m09-2019-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m10-2023.jpg",
+          "2023",
+          "images/prompts/12-24-26/memory/m10-2023-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m11-2024.jpg",
+          "2024",
+          "images/prompts/12-24-26/memory/m11-2024-full.jpg"
+        ],
+        [
+          "images/prompts/12-24-26/memory/m12-2026.jpg",
+          "2026",
+          "images/prompts/12-24-26/memory/m12-2026-full.jpg"
+        ]
+      ]
+    },
+    {
+      "theme": "Solo",
+      "size": [
+        4,
+        4
+      ],
+      "pairs": [
+        [
+          "images/prompts/12-24-26/solo/electric-guitar.mp3",
+          "Electric Guitar"
+        ],
+        [
+          "images/prompts/12-24-26/solo/saxophone.mp3",
+          "Saxophone"
+        ],
+        [
+          "images/prompts/12-24-26/solo/drums.mp3",
+          "Drums"
+        ],
+        [
+          "images/prompts/12-24-26/solo/bass-guitar.mp3",
+          "Bass Guitar"
+        ],
+        [
+          "images/prompts/12-24-26/solo/violin.mp3",
+          "Violin"
+        ],
+        [
+          "images/prompts/12-24-26/solo/cello.mp3",
+          "Cello"
+        ],
+        [
+          "images/prompts/12-24-26/solo/upright-bass.mp3",
+          "Upright Bass"
+        ],
+        [
+          "images/prompts/12-24-26/solo/piano.mp3",
+          "Piano"
+        ],
+        [
+          "images/prompts/12-24-26/solo/flute.mp3",
+          "Flute"
+        ],
+        [
+          "images/prompts/12-24-26/solo/clarinet.mp3",
+          "Clarinet"
+        ],
+        [
+          "images/prompts/12-24-26/solo/harmonica.mp3",
+          "Harmonica"
+        ],
+        [
+          "images/prompts/12-24-26/solo/bongos.mp3",
+          "Bongos"
+        ],
+        [
+          "images/prompts/12-24-26/solo/glockenspiel.mp3",
+          "Glockenspiel"
+        ],
+        [
+          "images/prompts/12-24-26/solo/harp.mp3",
+          "Harp"
+        ],
+        [
+          "images/prompts/12-24-26/solo/banjo.mp3",
+          "Banjo"
+        ],
+        [
+          "images/prompts/12-24-26/solo/steel-drum.mp3",
+          "Steel Drum"
+        ]
+      ]
+    }
+  ]
+}
